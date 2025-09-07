@@ -1,0 +1,17 @@
+import { useEffect } from 'react';
+
+export const useAsyncEffect = (
+  effect: CallBack<Promise<any>> | React.EffectCallback,
+  deps?: React.DependencyList | undefined,
+) => {
+  useEffect(() => {
+    const cleanupPromise = effect();
+
+    return () => {
+      if (cleanupPromise instanceof Promise) {
+        cleanupPromise.then(cleanup => cleanup && cleanup());
+      }
+    };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, deps);
+};

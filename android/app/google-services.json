@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "552496848750",
+    "firebase_url": "https://recipe-apps-b9a95-default-rtdb.firebaseio.com",
+    "project_id": "recipe-apps-b9a95",
+    "storage_bucket": "recipe-apps-b9a95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552496848750:android:8bc33af1f0dcd81323ab7f",
+        "android_client_info": {
+          "package_name": "com.recipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0POtThnBHoXeqPXGq0veS8YBqFNQgMhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
